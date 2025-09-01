@@ -9,6 +9,14 @@ requirements = []
 path = 'contracts/Gamepot.clar'
 clarity_version = 3
 epoch = 3.1
+[contracts.player-reputation]
+path = 'contracts/player-reputation.clar'
+clarity_version = 3
+epoch = 3.1
+[contracts.tournament-sponsorship]
+path = 'contracts/tournament-sponsorship.clar'
+clarity_version = 3
+epoch = 3.1
 [repl.analysis]
 passes = ['check_checker']
 
