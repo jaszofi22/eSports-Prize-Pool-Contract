@@ -1,0 +1,27 @@
+[project]
+name = 'Gamepot'
+description = ''
+authors = []
+telemetry = true
+cache_dir = '.\.cache'
+requirements = []
+[contracts.Gamepot]
+path = 'contracts/Gamepot.clar'
+clarity_version = 3
+epoch = 3.1
+[contracts.player-reputation]
+path = 'contracts/player-reputation.clar'
+clarity_version = 3
+epoch = 3.1
+[contracts.tournament-sponsorship]
+path = 'contracts/tournament-sponsorship.clar'
+clarity_version = 3
+epoch = 3.1
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
